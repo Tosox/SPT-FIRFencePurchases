@@ -29,7 +29,7 @@ namespace Tosox.FIRFencePurchases
         internal const string ModName = "FIR Fence Purchases";
         internal const string ModVersion = "1.1.0";
         internal const string ModAuthor = "Tosox";
-        internal const string ModSource = "https://github.com/Tosox/SPT-FIRFencePurchases";
+        internal const string ModSource = "https://gitlab.com/Tosox/SPT-FIRFencePurchases";
 
         public string ModGuid { get; init; } = "de.tosox.firfencepurchases";
         public string Name { get; init; } = ModName;
