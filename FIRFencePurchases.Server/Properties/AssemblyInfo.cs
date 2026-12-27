@@ -1,6 +1,6 @@
 ﻿using System.Reflection;
 using System.Runtime.InteropServices;
-using Tosox.FIRFencePurchases;
+using Tosox.FIRFencePurchases.Server;
 
 [assembly: AssemblyTitle(ModMetadata.ModName)]
 [assembly: AssemblyCompany(ModMetadata.ModSource)]

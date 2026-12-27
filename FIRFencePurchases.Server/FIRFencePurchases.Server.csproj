@@ -4,8 +4,8 @@
     <OutputType>Library</OutputType>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <RootNamespace>Tosox.FIRFencePurchases</RootNamespace>
-    <AssemblyName>Tosox.FIRFencePurchases</AssemblyName>
+    <RootNamespace>Tosox.FIRFencePurchases.Server</RootNamespace>
+    <AssemblyName>Tosox.FIRFencePurchases.Server</AssemblyName>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <Configurations>Debug;Release</Configurations>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>

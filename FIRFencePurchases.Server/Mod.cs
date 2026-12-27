@@ -4,7 +4,7 @@ using SPTarkov.Reflection.Patching;
 using SPTarkov.Server.Core.DI;
 using SPTarkov.Server.Core.Models.Spt.Mod;
 
-namespace Tosox.FIRFencePurchases
+namespace Tosox.FIRFencePurchases.Server
 {
     [Injectable(TypePriority = OnLoadOrder.Preload + 1)]
     public class FIRFencePurchases(

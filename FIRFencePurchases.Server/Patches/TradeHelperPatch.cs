@@ -6,7 +6,7 @@ using SPTarkov.Server.Core.Models.Eft.Trade;
 using SPTarkov.Server.Core.Models.Enums;
 using System.Reflection;
 
-namespace Tosox.FIRFencePurchases.Patches
+namespace Tosox.FIRFencePurchases.Server.Patches
 {
     [Injectable]
     public class TradeHelperPatch : AbstractPatch
