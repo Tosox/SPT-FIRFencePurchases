@@ -6,7 +6,7 @@ using SPTarkov.Server.Core.Models.Eft.Trade;
 using SPTarkov.Server.Core.Models.Enums;
 using System.Reflection;
 
-namespace Tosox.FIRFencePurchases.Patches
+namespace Tosox.FIRFencePurchases.Server.Patches
 {
     [Injectable]
     public class TradeHelperPatch : AbstractPatch
@@ -20,8 +20,8 @@ namespace Tosox.FIRFencePurchases.Patches
         public static bool PatchPrefix(ProcessBuyTradeRequestData buyRequestData, ref bool foundInRaid)
         {
             // Mark bought item as FIR
-            foundInRaid |= buyRequestData.Type == ItemEventActions.BUY_FROM_TRADER
-                && buyRequestData.TransactionId == Traders.FENCE;
+            if (buyRequestData.Type == ItemEventActions.BUY_FROM_TRADER && buyRequestData.TransactionId == Traders.FENCE)
+                foundInRaid = true;
 
             return true;
         }

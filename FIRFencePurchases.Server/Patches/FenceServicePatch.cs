@@ -5,7 +5,7 @@ using SPTarkov.Server.Core.Models.Eft.Common.Tables;
 using SPTarkov.Server.Core.Services.Commerce;
 using System.Reflection;
 
-namespace Tosox.FIRFencePurchases.Patches
+namespace Tosox.FIRFencePurchases.Server.Patches
 {
     [Injectable]
     public class FenceServicePatch : AbstractPatch
